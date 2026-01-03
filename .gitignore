@@ -1,0 +1,24 @@
+# NetBeans specific
+nbproject/private/
+build/
+dist/
+nbdist/
+nbactions.xml
+nb-configuration.xml
+
+# Compiled class files
+*.class
+
+# Log files
+*.log
+
+# Database files
+*.db
+*.sqlite
+
+# OS specific files
+.DS_Store
+Thumbs.db
+
+# SQL scripts (optional to ignore, but usually safe to keep if they are mock data)
+# populate_products.sql
